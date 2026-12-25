@@ -1,0 +1,65 @@
+name: mizan_gold_libya
+description: "ميزان الذهب ليبيا — تطبيق شامل لتسعير كسر الذهب والذهب الجديد والسبائك في السوق الليبي مع وضع التاجر والتحديث التلقائي."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  http: ^1.7.0
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.8
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  intl: ^0.20.3
+  pdf: ^3.14.0
+  printing: ^6.0.0
+  share_plus: ^13.3.1
+  webview_flutter: ^4.14.1
+  url_launcher: ^6.3.3
+  package_info_plus: ^10.2.2
+  open_filex: ^5.0.0
+  flutter_local_notifications: ^23.2.0
+  workmanager: ^0.10.11
+  fl_chart: ^1.3.2
+  file_picker: ^13.6.3
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+    - assets/fonts/NotoSansArabic-Regular.ttf
+    - assets/fonts/NotoSansArabic-Bold.ttf
+  fonts:
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+        - asset: assets/fonts/NotoSansArabic-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#0B0B0E"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#0B0B0E"
+    theme_color: "#D4AF37"
